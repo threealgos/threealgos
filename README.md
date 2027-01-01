@@ -22,6 +22,6 @@ Educational quantum-computing attack stack against the
 - Honest engineering: every report states exactly what is simulated, what fits which hardware
   budget, and what genuinely needs a future fault-tolerant machine
 
-> Main solver: [`CODE-SMART-MAX-v4.11.py`](https://github.com/threealgos/Quantum-Networks/blob/main/CODE-SMART-MAX-v4.10.py) —
+> Main solver: [`CODE-SMART-MAX` (v4.11.2)](https://github.com/threealgos/Quantum-Networks/blob/main/CODE-SMART-MAX-v4.10.py) —
 > one CLI for all solvers, platforms and credentials, with auto-scaling puzzle → qubits and an
 > unlimited default time budget.
